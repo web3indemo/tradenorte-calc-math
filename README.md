@@ -1,6 +1,6 @@
 # TradeNorte calculator math
 
-Small, dependency-free JavaScript functions used by the live TradeNorte educational calculators. This package is the **pure calculation layer only**. It is prepared for review and has not been published or licensed yet.
+Small, dependency-free JavaScript functions used by the live TradeNorte educational calculators. This package is the **pure calculation layer only**. The code is published in this repository; a LICENSE file has not been added yet.
 
 Live demos (same formulas, with a web interface):
 
