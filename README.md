@@ -1,6 +1,6 @@
 # TradeNorte calculator math
 
-Small, dependency-free JavaScript functions used by the live TradeNorte educational calculators. This package is the **pure calculation layer only**. The code is published in this repository; a LICENSE file has not been added yet.
+Small, dependency-free JavaScript functions used by the live TradeNorte educational calculators. This package is the **pure calculation layer only**. The code is published in this repository under the MIT License.
 
 Live demos (same formulas, with a web interface):
 
@@ -86,7 +86,7 @@ Vendor list prices mentioned in some tests (for example public “Save $X annual
 
 ## License
 
-**No LICENSE file is included yet.** If the author confirms this is original TradeNorte code, MIT is the proposed license for that code. That is a decision for the author, not a grant. Do not treat this folder as already open-sourced.
+MIT. See [LICENSE](./LICENSE).
 
 ## Disclaimer
 
